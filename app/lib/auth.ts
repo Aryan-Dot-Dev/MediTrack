@@ -49,7 +49,6 @@ const resolveDefaultBaseUrl = () => {
   return 'http://localhost:3000';
 };
 
-// Base URL - prefer explicit EXPO_PUBLIC_API_URL (set to your machine IP when hitting from devices)
 const BASE_URL = process.env.EXPO_PUBLIC_API_URL || resolveDefaultBaseUrl();
 
 const API: AxiosInstance = axios.create({
